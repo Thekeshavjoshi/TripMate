@@ -173,7 +173,7 @@ Returns simulated weather information for a supported destination and requested 
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/Thekeshavjoshi/TripMate.git>
 cd tripmate
 ```
 
